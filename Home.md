@@ -11,7 +11,8 @@ Welcome to the 7376222IT504 wiki!
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/8233208a-e2b7-4463-86aa-62e73d767e82)
 
 
-![image](https://github.com/deepak2915/7376222IT504/assets/142086023/2668e13f-5632-4955-85a1-15500d2ac7fa)
+![image](https://github.com/deepak2915/7376222IT504/assets/142086023/2c574c94-3bb4-4061-954f-0b5896a337f3)
+
 
 
 
