@@ -13,7 +13,9 @@ Welcome to the 7376222IT504 wiki!
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/2c574c94-3bb4-4061-954f-0b5896a337f3)
 7)Testing Postman API
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/364e955b-830a-4d70-a867-4f84560abab1)
-8)Rename and pushing to docker
+8)Build Docker Images
+![image](https://github.com/deepak2915/7376222IT504/assets/142086023/bd91304b-4aad-4259-bd2f-37754afb77c3)
+9)Rename and pushing to docker
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/8f383d93-3e6d-4f3c-8433-710e76dd791e)
 
 
