@@ -8,4 +8,6 @@ Welcome to the 7376222IT504 wiki!
 4)Download Postman
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/9a7cbf91-ee0d-4dbe-99e4-2e8faddcd598)
 
+5)Download Docker
+
 
