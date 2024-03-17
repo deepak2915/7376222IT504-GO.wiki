@@ -9,6 +9,7 @@ Welcome to the 7376222IT504 wiki!
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/9a7cbf91-ee0d-4dbe-99e4-2e8faddcd598)
 
 5)Download Docker
-![image](https://github.com/deepak2915/7376222IT504/assets/142086023/6ae7a57c-faec-4bda-93f6-ded9350bde95)
+![image](https://github.com/deepak2915/7376222IT504/assets/142086023/8233208a-e2b7-4463-86aa-62e73d767e82)
+
 
 
