@@ -21,6 +21,9 @@ Welcome to the 7376222IT504 wiki!
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/5d34a76c-dc85-47fb-8bdf-eab49d6e5a55)
 11)pushed to docker
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/3c4255ea-b21f-477a-99d6-120183fdd341)
+12)Pushed file into github
+![image](https://github.com/deepak2915/7376222IT504/assets/142086023/20e53cdb-22c6-47e0-b358-14da96dfbd69)
+
 
 
 
