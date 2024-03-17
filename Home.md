@@ -15,7 +15,7 @@ Welcome to the 7376222IT504 wiki!
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/364e955b-830a-4d70-a867-4f84560abab1)
 8)Build Docker Images
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/bd91304b-4aad-4259-bd2f-37754afb77c3)
-9)Build Another docker images
+9)Build new docker images
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/77bd40f6-b6a3-4bec-8d8e-f02163768bfb)
 10)Rename and pushing to docker
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/5d34a76c-dc85-47fb-8bdf-eab49d6e5a55)
