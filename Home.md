@@ -1,4 +1,4 @@
-Welcome to the 7376222IT504 wiki!
+Welcome to the 7376222IT504-GO wiki!
 
 1) Login into github and create new repositories
 2) Install VS Code and go extension
