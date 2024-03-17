@@ -11,7 +11,7 @@ Welcome to the 7376222IT504 wiki!
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/8233208a-e2b7-4463-86aa-62e73d767e82)
 6)Running Rest API
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/2c574c94-3bb4-4061-954f-0b5896a337f3)
-7)Postman API
+7) Testing Postman API
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/364e955b-830a-4d70-a867-4f84560abab1)
 8)pushing to docker
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/8f383d93-3e6d-4f3c-8433-710e76dd791e)
