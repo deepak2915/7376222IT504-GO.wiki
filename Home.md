@@ -19,8 +19,9 @@ Welcome to the 7376222IT504 wiki!
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/77bd40f6-b6a3-4bec-8d8e-f02163768bfb)
 10)Rename and pushing to docker
 ![image](https://github.com/deepak2915/7376222IT504/assets/142086023/5d34a76c-dc85-47fb-8bdf-eab49d6e5a55)
+11)pushed to docker
+![image](https://github.com/deepak2915/7376222IT504/assets/142086023/3c4255ea-b21f-477a-99d6-120183fdd341)
 
-11)
 
 
 
